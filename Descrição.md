@@ -5,7 +5,8 @@ O Projeto Article+ é uma aplicação web que visa armazenar artigos e textos de
 ## Funcionamento
 * O sistema exibirá artigos e textos escritos pelos usuários.
 * Os usuários poderão realizar pesquisas por título, autor e assuntos.
-* Os autores terão a capacidade de alterar o nome, conteúdo e assuntos dos artigos que escreveram.
+* Os autores terão a capacidade de publicar varios artigos e alterar os artigos que escreveram.
+* Os administradores poderão criar novos usuários e editar as informaçõesm dos usuários já existentes.
 * Cada artigo será composto por:
   * Titulo (obrigatório)
   * Texto (obrigatório)
