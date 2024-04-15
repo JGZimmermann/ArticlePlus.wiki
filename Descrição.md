@@ -7,9 +7,10 @@ O Projeto Article+ é uma aplicação web que visa armazenar artigos e textos de
 * Os usuários poderão realizar pesquisas por título, autor e assuntos.
 * Os autores terão a capacidade de alterar o nome, conteúdo e assuntos dos artigos que escreveram.
 * Cada artigo será composto por:
-  * Nome (obrigatório)
+  * Titulo (obrigatório)
   * Texto (obrigatório)
   * Autor (obrigatório)
+  * Data da postagem
   * Thumbnail (imagem representativa, se disponível)
   * Vários assuntos relacionados
 * Cada usuário será composto por:
@@ -32,13 +33,18 @@ Existirão dois tipos de usuários:
   * O cadastro de usuários será realizado pelo admin, que criará a conta e a enviará para o usuário.
   * Editores logados poderão publicar, editar ou excluir seus próprios artigos.
 ## Detalhes do Projeto
-O projeto incluirá campos para criação de usuário:
+O projeto incluirá seguintes campos:
 
-* Nome do usuário
-* E-mail do usuário
-* Senha do usuário
-* Data do post
-* Thumbnail do post
-* Seleção do autor para pesquisa
+Campos para usuário
+* Nome
+* E-mail
+* Senha
+
+Campos para o post
+* Titulo
+* Descrição
+* Data
+* Thumbnail
+* Autor
 * Seleção de post público ou privado
 * Seleção de assuntos para pesquisa
