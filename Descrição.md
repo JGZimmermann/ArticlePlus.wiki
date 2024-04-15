@@ -1,17 +1,39 @@
-# Descrição geral do projeto
-**Projeto Article+**: Uma aplicação web para armazenar artigos e textos de usuários, criando um repositório.
+# **Projeto Article+**
+## Descrição Geral
+O Projeto Article+ é uma aplicação web que visa armazenar artigos e textos de usuários, criando um repositório centralizado.
 
-## **Funcionamento:**
-* O sistema exibirá artigos e textos dos usuários.
-* Os usuários poderão pesquisar por título, autor e assuntos.
-* Os autores poderão alterar o nome, conteúdo e assuntos dos artigos que escreveram.
-* Cada artigo terá nome, texto e autor, podendo incluir uma thumbnail e vários assuntos.
-* Relação 1:N será a relação o autor possuir vários posts e um post ter apenas um autor. 
-* Relação N:N será a relação entre um assunto poder ser adicionado a vários posts e um post poder possuir vários assuntos.
-* A requisição Ajax será empregada para notificar quando for feita uma nova postagem de artigo.
+## Funcionamento
+* O sistema exibirá artigos e textos escritos pelos usuários.
+* Os usuários poderão realizar pesquisas por título, autor e assuntos.
+* Os autores terão a capacidade de alterar o nome, conteúdo e assuntos dos artigos que escreveram.
+* Cada artigo será composto por:
+  * Nome
+  * Texto
+  * Autor
+  * Thumbnail (imagem representativa, se disponível)
+  * Vários assuntos relacionados
+* As relações entre entidades serão:
+  * Relação 1:N: Um autor pode possuir vários artigos, mas cada artigo terá apenas um autor.
+  * Relação N:N: Um assunto pode ser associado a vários artigos, e um artigo pode abordar vários assuntos.
+* A requisição Ajax será utilizada para notificar quando novos artigos forem postados.
+## Usuários
+Existirão dois tipos de usuários:
 
-## **Usuários:**
-* Admin: Poderá excluir qualquer artigo e terá acesso a um painel de administração.
-* Editores: Podem editar apenas seus próprios artigos.
-* O cadastro de usuários será feito pelo admin, que criará a conta e a enviará para o usuário.
-* Editores logados poderão publicar, editar ou excluir seus próprios artigos.
+* Admin:
+  * Poderá excluir qualquer artigo.
+  * Terá acesso a um painel de administração.
+* Editores:
+  * Podem editar apenas seus próprios artigos.
+  * O cadastro de usuários será realizado pelo admin, que criará a conta e a enviará para o usuário.
+  * Editores logados poderão publicar, editar ou excluir seus próprios artigos.
+## Detalhes do Projeto
+O projeto incluirá campos para criação de usuário:
+
+* Nome do usuário
+* E-mail do usuário
+* Senha do usuário
+* Data do post
+* Thumbnail do post
+* Seleção do autor para pesquisa
+* Seleção de post público ou privado
+* Seleção de assuntos para pesquisa
