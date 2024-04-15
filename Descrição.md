@@ -10,7 +10,7 @@ O Projeto Article+ é uma aplicação web que visa armazenar artigos e textos de
   * Titulo (obrigatório)
   * Texto (obrigatório)
   * Autor (obrigatório)
-  * Data da postagem
+  * Data da postagem (obrigatório)
   * Thumbnail (imagem representativa, se disponível)
   * Vários assuntos relacionados
 * Cada usuário será composto por:
@@ -36,15 +36,16 @@ Existirão dois tipos de usuários:
 O projeto incluirá seguintes campos:
 
 Campos para usuário
-* Nome
-* E-mail
-* Senha
+* Nome (obrigatório)
+* E-mail (obrigatório)
+* Senha (obrigatório)
+* Foto
 
 Campos para o post
-* Titulo
-* Descrição
-* Data
+* Titulo (obrigatório)
+* Descrição (obrigatório)
+* Autor (obrigatório)
+* Data (obrigatório)
 * Thumbnail
-* Autor
 * Seleção de post público ou privado
 * Seleção de assuntos para pesquisa
