@@ -7,11 +7,16 @@ O Projeto Article+ é uma aplicação web que visa armazenar artigos e textos de
 * Os usuários poderão realizar pesquisas por título, autor e assuntos.
 * Os autores terão a capacidade de alterar o nome, conteúdo e assuntos dos artigos que escreveram.
 * Cada artigo será composto por:
-  * Nome
-  * Texto
-  * Autor
+  * Nome (obrigatório)
+  * Texto (obrigatório)
+  * Autor (obrigatório)
   * Thumbnail (imagem representativa, se disponível)
   * Vários assuntos relacionados
+* Cada usuário será composto por:
+  * Nome (obrigatório)
+  * E-mail (obrigatório)
+  * Tipo (obrigatório)
+  * Foto
 * As relações entre entidades serão:
   * Relação 1:N: Um autor pode possuir vários artigos, mas cada artigo terá apenas um autor.
   * Relação N:N: Um assunto pode ser associado a vários artigos, e um artigo pode abordar vários assuntos.
