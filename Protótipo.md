@@ -1,2 +1,2 @@
-Link para o Figma: https://www.figma.com/design/g7tq8sPsJ4cUc1CThOAoXQ/Article%2B?node-id=40%3A388&t=zbdns9PecvbGKYQw-1
-Link para o Vídeo: https://drive.google.com/file/d/1LJ6aFfJmhFdfLP-Vbcebx53leFq3aa8P/view?usp=sharing
+* # Link para o Figma: [Projeto no Figma](https://www.figma.com/design/g7tq8sPsJ4cUc1CThOAoXQ/Article%2B?node-id=40%3A388&t=zbdns9PecvbGKYQw-1)
+* Link para o Vídeo: [Vídeo explicando Fluxo do projeto](https://youtu.be/HAvTJ_P-QBE)
